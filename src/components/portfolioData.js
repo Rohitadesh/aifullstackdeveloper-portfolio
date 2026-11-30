@@ -15,7 +15,6 @@ import {
   SiGithub,
   SiPostman,
   SiLangchain,
-  SiOpenai,
 } from "react-icons/si";
 
 import {
@@ -46,8 +45,8 @@ export const techs = [
   { name: "Docker", icon: SiDocker },
   { name: "LangGraph", icon: FaRobot },
   { name: "LangChain", icon: SiLangchain },
-  { name: "OpenAI", icon: SiOpenai },
-  { name: "LLM Integration", icon: SiOpenai },
+  { name: "OpenAI", icon: FaRobot },
+  { name: "LLM Integration", icon: FaRobot },
   { name: "RAG Development", icon: FaRobot },
   { name: "Embeddings", icon: FaDatabase },
   { name: "Vector Databases (ChromaDB)", icon: FaDatabase },
@@ -98,8 +97,8 @@ export const skills = [
     items: [
       { name: "LangGraph", icon: FaRobot },
       { name: "LangChain", icon: SiLangchain },
-      { name: "OpenAI", icon: SiOpenai },
-      { name: "LLM Integration", icon: SiOpenai },
+      { name: "OpenAI", icon: FaRobot },
+      { name: "LLM Integration", icon: FaRobot },
       { name: "RAG Development", icon: FaRobot },
       { name: "Embeddings", icon: FaDatabase },
       { name: "Vector Databases (ChromaDB)", icon: FaDatabase },
