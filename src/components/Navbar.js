@@ -76,7 +76,7 @@ export default function Navbar() {
 
             <Button
               variant="contained"
-              href="https://drive.google.com/uc?export=download&id=1aJnCUD-JK5ShKGFq2mOc35ukKhFYDWNv"
+              href="https://drive.google.com/uc?export=download&id=1xZ2d2U307ouBzLY3sriEWBz0zBvVfJdH"
               target="_blank"
               rel="noopener noreferrer"
               endIcon={<Download />}
@@ -122,7 +122,7 @@ export default function Navbar() {
           <Button
             fullWidth
             variant="contained"
-            href="https://drive.google.com/uc?export=download&id=1aJnCUD-JK5ShKGFq2mOc35ukKhFYDWNv"
+            href="https://drive.google.com/uc?export=download&id=1xZ2d2U307ouBzLY3sriEWBz0zBvVfJdH"
             target="_blank"
              rel="noopener noreferrer"
             endIcon={<Download />}
