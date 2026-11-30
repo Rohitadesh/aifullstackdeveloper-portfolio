@@ -159,6 +159,38 @@ a {
   animation-play-state: paused;
 }
 
+.hero-illustration {
+  background: linear-gradient(135deg, #e8faf6 0%, #ffffff 48%, #eaf2ff 100%);
+}
+
+.hero-assistant-card {
+  background-color: rgba(255, 255, 255, 0.97);
+}
+
+.hero-social-card {
+  background: linear-gradient(135deg, rgba(236, 253, 250, 0.95), #ffffff);
+}
+
+html.dark main .hero-illustration {
+  background: linear-gradient(135deg, #102b31 0%, #101b2d 52%, #142a40 100%);
+}
+
+html.dark main .hero-assistant-card {
+  border-color: #334155;
+  background-color: #111d30;
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.32);
+}
+
+html.dark main .hero-social-card {
+  border-color: rgba(45, 212, 191, 0.55);
+  background: linear-gradient(135deg, #102d32, #111d30);
+}
+
+html.dark main .hero-code-window {
+  background: #070d19;
+  box-shadow: 0 24px 45px rgba(0, 0, 0, 0.5);
+}
+
 @keyframes marquee-scroll {
   from {
     transform: translateX(0);

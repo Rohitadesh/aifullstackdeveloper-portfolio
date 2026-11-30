@@ -129,15 +129,9 @@ export default function Hero({ onOpenProjects }) {
         </div>
 
         <div className="flex min-w-0 flex-col gap-6">
-          <div className="relative min-h-[360px] overflow-hidden rounded-[2rem] bg-gradient-to-br from-teal-50 via-white to-blue-50 p-4 sm:min-h-[430px] sm:p-6 lg:min-h-[450px]">
-            <div className="absolute right-8 top-8 flex rotate-12 gap-2" aria-hidden="true">
-              <span className="h-5 w-2 rounded-full bg-teal-400" />
-              <span className="mt-3 h-5 w-2 rounded-full bg-teal-400" />
-              <span className="mt-6 h-5 w-2 rounded-full bg-teal-400" />
-            </div>
-
-            <div className="absolute left-[8%] top-[8%] z-10 w-[86%] rounded-3xl border border-slate-200 bg-white/95 p-5 shadow-xl sm:p-7">
-              <h2 className="mb-5 flex items-center gap-3 text-lg font-extrabold text-slate-900 sm:text-2xl">
+          <div className="hero-illustration relative flex min-h-[470px] flex-col justify-center overflow-hidden rounded-[2rem] p-4 sm:min-h-[500px] sm:p-6 lg:min-h-[520px]">
+            <div className="hero-assistant-card relative z-10 ml-[2%] w-[92%] rounded-3xl border border-slate-200 p-4 shadow-xl sm:w-[88%] sm:p-6">
+              <h2 className="mb-4 flex items-center gap-3 text-lg font-extrabold text-slate-900 sm:mb-5 sm:text-2xl">
                 <span aria-hidden="true" className="text-2xl text-amber-500 sm:text-3xl">✦</span>
                 AI Assistant
               </h2>
@@ -154,15 +148,15 @@ export default function Hero({ onOpenProjects }) {
               </div>
             </div>
 
-            <div className="absolute bottom-[8%] right-[5%] z-20 w-[88%] rounded-[1.75rem] bg-slate-900 p-5 shadow-2xl sm:p-7">
-              <div className="mb-5 flex gap-2.5" aria-hidden="true">
+            <div className="hero-code-window relative z-20 -mt-4 ml-auto mr-[2%] w-[90%] rounded-[1.75rem] bg-slate-900 p-4 shadow-2xl sm:-mt-5 sm:w-[86%] sm:p-5">
+              <div className="mb-4 flex gap-2.5" aria-hidden="true">
                 <span className="h-3.5 w-3.5 rounded-full bg-red-400" />
                 <span className="h-3.5 w-3.5 rounded-full bg-amber-400" />
                 <span className="h-3.5 w-3.5 rounded-full bg-green-400" />
               </div>
               {[1, 2, 3, 4, 5, 6].map((line) => (
-                <div key={line} className="mb-3 flex items-center gap-4 last:mb-0">
-                  <span className="w-4 text-sm font-semibold text-slate-500">{line}</span>
+                <div key={line} className="mb-2 flex items-center gap-4 last:mb-0">
+                  <span className="w-4 text-xs font-semibold text-slate-500 sm:text-sm">{line}</span>
                   <span className="h-2.5 flex-1 rounded-full bg-teal-400" />
                 </div>
               ))}
@@ -173,7 +167,7 @@ export default function Hero({ onOpenProjects }) {
             variants={fadeRight}
             initial="hidden"
             animate="visible"
-            className="rounded-3xl border border-teal-300 bg-gradient-to-br from-teal-50/90 to-white p-5 shadow-sm sm:p-6"
+            className="hero-social-card rounded-3xl border border-teal-300 p-5 shadow-sm sm:p-6"
           >
             <h2 className="mb-4 flex items-center gap-2 text-xl font-extrabold tracking-tight text-slate-900 sm:text-2xl">
               <span className="h-3 w-3 rounded-full bg-teal-500" aria-hidden="true" />
