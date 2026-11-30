@@ -5,6 +5,7 @@ const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
 });
+// correct add please
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
