@@ -32,7 +32,6 @@ export const navItems = [
   "Skills",
   "Experience",
   "Projects",
-  "GenAI",
   "Contact",
 ];
 import { FaAws } from "react-icons/fa";

@@ -121,6 +121,9 @@ export default function ContactSection() {
             <div className="mt-6 flex flex-wrap gap-3">
               <Button
                 variant="contained"
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=adeshnagalikar2000%40gmail.com&su=Portfolio%20Contact&body=Hi%20Adesh%2C"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="contact-primary-button !rounded-2xl !bg-teal-600 !px-6 !py-3 !font-bold !normal-case"
               >
                 Contact Me

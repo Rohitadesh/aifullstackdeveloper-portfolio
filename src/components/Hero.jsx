@@ -119,7 +119,9 @@ export default function Hero({ onOpenProjects }) {
             </Button>
             <Button
               variant="outlined"
-              href="mailto:adeshnagalikar2000@gmail.com?subject=Portfolio%20Contact&body=Hi%20Adesh,"
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=adeshnagalikar2000%40gmail.com&su=Portfolio%20Contact&body=Hi%20Adesh%2C"
+              target="_blank"
+              rel="noopener noreferrer"
               endIcon={<MailOutlineOutlinedIcon />}
               className="home-contact-button !rounded-2xl !border-slate-300 !px-6 !py-3 !font-bold !normal-case !text-slate-800"
             >
